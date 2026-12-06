@@ -31,10 +31,10 @@
           <div class="eyebrow"><span class="eyebrow-dot"></span> A clearer view of what's next</div>
           <h1>ITCS<br><span>Diagnostic</span></h1>
           <p class="hero-tagline">Infrastructure - Automation - Operation</p>
-          <p class="hero-copy">A practical first look at the systems behind your business. Find what's working, spot the friction, and focus on the next right move.</p>
+          <p class="hero-copy">A guided 60-question discovery assessment for the technology, security and operations behind your business. Find what's working, surface concerns and focus on the next right move.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#diagnostic">Begin your diagnostic <span aria-hidden="true">→</span></a>
-            <span class="hero-note"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> About 10 minutes</span>
+            <span class="hero-note"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 5.5V10l3 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg> 60–90 minutes</span>
           </div>
           <div class="hero-footnote"><span class="hero-line"></span> Smart Technology. Real Impact.</div>
         </div>
@@ -51,67 +51,89 @@
         <div class="intro-grid">
           <div><h2>Good decisions start<br>with <span>a clearer picture.</span></h2></div>
           <div class="intro-copy">
-            <p>This short, guided diagnostic helps surface opportunities across your IT infrastructure, security, field operations, and day-to-day workflows.</p>
-            <p>Answer based on how things work today. There are no trick questions, and your results are yours to keep.</p>
+            <p>This guided assessment follows the ITCS Free Business Technology &amp; Cybersecurity Assessment, version 2.0. It covers infrastructure, security, operations, administration, business impact and AI readiness.</p>
+            <p>Allow 60–90 minutes or split it into two sessions. Answers are self-reported unless independently validated, and results stay in your browser unless you export them.</p>
+            <p class="safety-note">This is a screening, not a technical audit, certification or compliance determination. Do not request passwords or perform scans without separate written authorization. Security topics are informed by the <a href="https://doi.org/10.6028/NIST.SP.1300" target="_blank" rel="noopener noreferrer">NIST CSF 2.0 Small Business Quick-Start Guide (SP 1300)</a>; scoring and operational questions are ITCS-specific.</p>
           </div>
         </div>
         <div class="steps-grid">
           <article class="step-card"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">⌁</span><h3>Tell us the basics</h3><p>A little context helps make your results more relevant.</p></article>
-          <article class="step-card"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">◉</span><h3>Rate what you see</h3><p>Work through 20 practical questions. Add a note wherever it helps.</p></article>
+          <article class="step-card"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">◉</span><h3>Rate what you see</h3><p>Work through 60 practical questions across 10 areas. Add notes or flag urgent concerns.</p></article>
           <article class="step-card"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">↗</span><h3>Take your report</h3><p>Review your scores, choose a next step, then download or email your results.</p></article>
         </div>
       </section>
 
       <section class="diagnostic-section" id="diagnostic">
-        <div class="section-kicker">YOUR INITIAL DIAGNOSTIC <span>20 QUESTIONS / 4 AREAS</span></div>
+        <div class="section-kicker">YOUR BUSINESS TECHNOLOGY &amp; CYBERSECURITY ASSESSMENT <span>60 QUESTIONS / 10 AREAS · V2.0</span></div>
         <div class="diagnostic-heading">
           <div><h2>Let's get a baseline.</h2><p>Answer for the way your business operates today—not the way you hope it will.</p></div>
-          <div class="progress-box" aria-live="polite"><span class="progress-label">YOUR PROGRESS</span><span class="progress-count" id="progressCount">0 <small>/ 20</small></span><div class="progress-track"><span id="progressBar"></span></div></div>
+          <div class="progress-box" aria-live="polite"><span class="progress-label">YOUR PROGRESS</span><span class="progress-count" id="progressCount">0 <small>/ 60</small></span><div class="progress-track"><span id="progressBar"></span></div></div>
         </div>
         <form id="diagnosticForm">
           <section class="form-panel metadata-panel" aria-labelledby="aboutHeading">
-            <div class="panel-heading"><div class="panel-number">00</div><div><h3 id="aboutHeading">A little about you</h3><p>Fields marked <span class="required-mark">*</span> are required.</p></div></div>
+            <div class="panel-heading"><div class="panel-number">00</div><div><h3 id="aboutHeading">Assessment details</h3><p>Complete what you know; all details are optional.</p></div></div>
             <div class="metadata-grid">
-              <label class="field"><span>Company <span class="required-mark">*</span></span><input name="company" autocomplete="organization" required maxlength="100" placeholder="Your company name"></label>
-              <label class="field"><span>Contact <span class="required-mark">*</span></span><input name="contact" autocomplete="name" required maxlength="100" placeholder="Full name"></label>
-              <label class="field"><span>Date <span class="required-mark">*</span></span><input name="date" type="date" required></label>
+              <label class="field"><span>Company</span><input name="company" autocomplete="organization" maxlength="100" placeholder="Your company name"></label>
+              <label class="field"><span>Contact</span><input name="contact" autocomplete="name" maxlength="100" placeholder="Full name"></label>
+              <label class="field"><span>Date</span><input name="date" type="date"></label>
               <label class="field"><span>Interviewer</span><input name="interviewer" maxlength="100" placeholder="Name, if applicable"></label>
               <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" maxlength="50" placeholder="Phone number"></label>
               <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" maxlength="150" placeholder="name@company.com"></label>
+              <label class="field"><span>Employees</span><input name="employees" type="number" min="0" step="1" inputmode="numeric" placeholder="Number of employees"></label>
+              <label class="field"><span>Locations</span><input name="locations" type="number" min="0" step="1" inputmode="numeric" placeholder="Number of locations"></label>
+              <label class="field"><span>Current IT provider</span><input name="itProvider" maxlength="150" placeholder="Provider or in-house team"></label>
+              <label class="field"><span>Lead source</span><input name="leadSource" maxlength="100" placeholder="How did you hear about us?"></label>
+              <label class="field"><span>Renewal date</span><input name="renewalDate" type="date"></label>
+              <label class="field"><span>Primary business concern</span><input name="primaryConcern" maxlength="300" placeholder="What prompted this assessment?"></label>
             </div>
           </section>
           <div id="questionGroups"></div>
           <section class="form-panel followup-panel" aria-labelledby="followupHeading">
-            <div class="panel-heading"><div class="panel-number">05</div><div><h3 id="followupHeading">Your priorities &amp; next step</h3><p>Use your results to decide what would be most useful from here.</p></div></div>
+            <div class="panel-heading"><div class="panel-number">11</div><div><h3 id="followupHeading">Business impact &amp; next steps</h3><p>Capture the operational context, urgent items and follow-up plan.</p></div></div>
             <div class="followup-grid">
-              <fieldset class="field-set"><legend>Recommended next step</legend><label class="select-wrap"><select name="nextStep"><option value="">Select a next step</option><option>No immediate action</option><option>Paid IT Assessment</option><option>Paid Operations Assessment</option><option>Both</option></select></label></fieldset>
-              <label class="field"><span>Client priority / timing</span><input name="priority" maxlength="200" placeholder="e.g., Improve job visibility this quarter"></label>
+              <label class="field"><span>Monthly IT / telecom spend ($)</span><input name="monthlySpend" type="number" min="0" step="any" inputmode="decimal" placeholder="Approximate monthly spend"></label>
+              <label class="field"><span>Estimated downtime hours / month</span><input name="downtimeHours" type="number" min="0" step="any" inputmode="decimal" placeholder="Hours per month"></label>
+              <label class="field"><span>Affected employees</span><input name="affectedEmployees" type="number" min="0" step="1" inputmode="numeric" placeholder="Number of employees"></label>
+              <label class="field"><span>Approx. hourly labor cost ($)</span><input name="hourlyLaborCost" type="number" min="0" step="any" inputmode="decimal" placeholder="Approximate cost per hour"></label>
+              <fieldset class="field-set"><legend>Next step</legend><label class="select-wrap"><select name="nextStep"><option value="">Select a next step</option><option>No action</option><option>Paid IT assessment</option><option>Paid operations assessment</option><option>Managed IT proposal</option><option>Project proposal</option><option>Further discovery</option></select></label></fieldset>
+              <label class="field"><span>Client priority / timing</span><input name="clientPriority" maxlength="200" placeholder="e.g., Improve job visibility this quarter"></label>
               <label class="field"><span>Follow-up date</span><input name="followupDate" type="date"></label>
             </div>
+            <div class="top-opportunities"><label class="field"><span>Urgent concern / validation required</span><textarea name="urgentConcern" rows="2" maxlength="500" placeholder="Record concerns requiring prompt attention, regardless of score"></textarea></label></div>
             <div class="top-opportunities"><span class="subsection-label">Top three opportunities to explore</span><div class="opportunity-fields">
               <label class="field"><span>Opportunity 1</span><input name="opportunity1" maxlength="200" placeholder="First opportunity"></label>
               <label class="field"><span>Opportunity 2</span><input name="opportunity2" maxlength="200" placeholder="Second opportunity"></label>
               <label class="field"><span>Opportunity 3</span><input name="opportunity3" maxlength="200" placeholder="Third opportunity"></label>
             </div></div>
-            <p class="closing-question">Suggested closing question: “Which one of these issues would make the biggest difference to your business if it were solved?”</p>
+            <div class="priority-grid">
+              <label class="field"><span>30-day priority</span><textarea name="priority30" rows="2" maxlength="300" placeholder="Priority for the next 30 days"></textarea></label>
+              <label class="field"><span>60-day priority</span><textarea name="priority60" rows="2" maxlength="300" placeholder="Priority for the next 60 days"></textarea></label>
+              <label class="field"><span>90-day priority</span><textarea name="priority90" rows="2" maxlength="300" placeholder="Priority for the next 90 days"></textarea></label>
+            </div>
+            <p class="closing-question"><strong>Closing question:</strong> “Which one of these issues would make the biggest difference to your business if it were solved?”</p>
+            <label class="field closing-response"><span>Client response</span><textarea name="closingResponse" rows="2" maxlength="500" placeholder="Optional notes"></textarea></label>
           </section>
-          <div class="form-submit-row"><p>Your answers stay in this browser until you choose to export them.</p><button type="submit" class="button button-primary">View my results <span aria-hidden="true">→</span></button></div>
+          <div class="form-submit-row"><p>Choose one response for every question. Your answers stay in this browser until you export them.</p><button type="submit" class="button button-primary">View my results <span aria-hidden="true">→</span></button></div>
         </form>
 
         <section class="results-section" id="results" aria-labelledby="resultsHeading" hidden>
-          <div class="results-topline"><span class="eyebrow-dot"></span> YOUR INITIAL DIAGNOSTIC RESULTS</div>
+          <div class="results-topline"><span class="eyebrow-dot"></span> YOUR ASSESSMENT RESULTS · VERSION 2.0</div>
           <div class="results-heading">
             <div><h2 id="resultsHeading">Your next move,<br><span>made clearer.</span></h2><p id="resultsIntro"></p></div>
-            <div class="overall-score"><span>OVERALL SCORE</span><strong id="overallScore">—</strong><small>out of 100</small></div>
+            <div class="results-metrics">
+              <div class="overall-score"><span>HEALTH SCORE</span><strong id="overallScore">—</strong><small id="scoreCaption">out of 100</small></div>
+              <div class="overall-score coverage-score"><span>COVERAGE</span><strong id="coverageScore">—</strong><small id="coverageCaption">of applicable questions</small></div>
+            </div>
           </div>
           <div class="score-grid" id="scoreGrid"></div>
           <div class="results-detail-grid">
             <section class="result-card"><div class="result-card-kicker">AREAS TO EXPLORE</div><h3>Top opportunities</h3><ol id="opportunityList"></ol></section>
             <section class="result-card"><div class="result-card-kicker">YOUR FOLLOW-UP</div><h3>Recommended next step</h3><p class="next-step-result" id="nextStepResult"></p><dl id="followupDetails"></dl></section>
           </div>
-          <div class="disclaimer"><span aria-hidden="true">ⓘ</span><p><strong>A note on this diagnostic.</strong> This screening is intended to support an initial conversation. It is not a technical audit, security certification, or compliance assessment. Scores are preliminary and based on client statements; they do not guarantee that any system is secure or compliant.</p></div>
+          <section class="urgent-results" id="urgentResults" hidden aria-labelledby="urgentHeading"><div class="result-card-kicker">REQUIRES ATTENTION REGARDLESS OF SCORE</div><h3 id="urgentHeading">Urgent concerns / validation</h3><ul id="urgentList"></ul></section>
+          <div class="disclaimer"><span aria-hidden="true">ⓘ</span><p><strong>Screening disclaimer.</strong> This is a self-reported screening, not a technical audit, certification or compliance determination. Answers are self-reported unless independently validated. Do not request passwords or perform scans without separate written authorization. Health scores are not probabilities of attack. Reference: <a href="https://doi.org/10.6028/NIST.SP.1300" target="_blank" rel="noopener noreferrer">NIST CSF 2.0 Small Business Quick-Start Guide (SP 1300)</a>.</p></div>
           <div class="results-actions"><button type="button" class="button button-primary" id="downloadPdf">Download PDF <span aria-hidden="true">↓</span></button><button type="button" class="button button-outline" id="emailResults">Prepare email <span aria-hidden="true">↗</span></button><button type="button" class="text-button" id="editAnswers">← Edit answers</button></div>
-          <p class="email-disclosure" id="emailDisclosure" hidden>Your email app will open with a summary and your report details. Review the message, attach the downloaded PDF if you wish, and press Send. ITCS does not receive anything until you send it.</p>
+          <p class="email-disclosure" id="emailDisclosure" hidden>Your email app will open with an assessment summary. Review it, attach the downloaded PDF if you wish, and press Send. No email is sent to ITCS until you send it.</p>
         </section>
       </section>
     </main>
@@ -119,6 +141,6 @@
       <a class="brand footer-brand" href="#home" aria-label="ITCS home"><span class="brand-logo" role="img" aria-label="ITCS Developers"></span><span class="brand-divider">/</span><span class="brand-sub">DIAGNOSTIC</span></a>
       <span>Infrastructure - Automation - Operation</span><span>Smart Technology. Real Impact.</span>
     </footer>
-    <script src="app.js"></script>
+    <script type="module" src="app.js"></script>
   </body>
 </html>
